@@ -1,4 +1,5 @@
 import { Download, ExternalLink } from "lucide-react";
+import MobileCatalogViewer from "./MobileCatalogViewer";
 
 const CatalogSection = () => {
   return (
@@ -33,12 +34,13 @@ const CatalogSection = () => {
           </a>
         </div>
 
-        <div className="catalog-frame mx-auto max-w-5xl overflow-hidden rounded-xl border border-white/10 bg-background shadow-2xl shadow-black/20" data-reveal>
+        <div className="catalog-frame mx-auto max-w-4xl rounded-xl border border-white/10 bg-background p-3 shadow-2xl shadow-black/20 sm:p-4" data-reveal>
+          <MobileCatalogViewer />
           <iframe
             src="/catalogo-ade-accesorios.pdf"
             title="Catálogo A & DE Accesorios"
-            className="w-full"
-            style={{ height: "min(76vh, 760px)", minHeight: 480 }}
+            className="hidden w-full md:block"
+            style={{ height: "min(68vh, 680px)", minHeight: 420 }}
             loading="lazy"
           />
         </div>
